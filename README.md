@@ -16,7 +16,7 @@ sudo dnf install gcc glibc-devel binutils make nasm gdb
 make -C part1
 ./part1/symmetry
 echo $?
-gdb -nx -q -batch -ex 'break *done' -ex run -ex 'x/1ub &result' ./part1/symmetry
+gdb -nx -q -batch -d part1 -ex 'break *done' -ex run -ex 'x/1ub &result' ./part1/symmetry
 ```
 
 Программа завершается без вывода. Команда `echo $?` сразу после запуска показывает код завершения 0. Сам ответ хранится в памяти. В строке GDB с меткой `<result>` должно быть 1.
