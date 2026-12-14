@@ -1,0 +1,5 @@
+.DS_Store
+/part1/symmetry
+/part1/*.o
+/part2/bin/
+/.idea/
